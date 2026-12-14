@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="2" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>PERCENT</hp:t></hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="3" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>FIXED</hp:t></hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="4" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>BETWEEN_FONT_LINES</hp:t></hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="5" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>BETWEEN_FONT_LINES_AT_LEAST</hp:t></hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="6" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>BETWEEN_FONT_LINES_WITH_EXTRA</hp:t></hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="7" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>INHERIT_FROM_LINKED_STYLE</hp:t></hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>ONLY_IN_FIXED</hp:t></hp:run>
+  </hp:p>
+</hs:sec>

@@ -1,0 +1,22 @@
+# Build products
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Python (Server/)
+__pycache__/
+*.pyc
+
+# Local scratch
+*.log
+logs/
+
+# Scratch of the card workspaces
+work/
+
+# Disk images made by scripts/make-dmg.sh
+dist/

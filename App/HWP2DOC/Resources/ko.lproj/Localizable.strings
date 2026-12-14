@@ -1,0 +1,122 @@
+/* The Korean strings of HWP2DOC. Section 11 of the handoff asks for the
+   strings of the app in Korean and in English, in string catalogs. */
+
+/* The name of the app. */
+"app.name" = "HWP2DOC";
+
+/* The name of a file, with the name as the only argument. */
+"file.name" = "%@";
+
+/* The title of the choice window. */
+"choice.title" = "변환 형식";
+/* The button that writes a Word document. */
+"choice.docx" = "Word 문서 (DOCX)";
+/* The button that writes a PDF. */
+"choice.pdf" = "PDF";
+/* The checkbox that remembers the choice. */
+"choice.remember" = "이 선택을 기억하기";
+/* The line that recommends the PDF when no application can open the Word
+   document. */
+"choice.pdfRecommended" = "이 Mac에 Word 문서를 열 수 있는 앱이 없습니다. PDF를 권장합니다.";
+
+/* The title of the progress window. */
+"progress.title" = "변환 중";
+
+/* The buttons of the app. */
+"button.cancel" = "취소";
+"button.ok" = "확인";
+"button.skip" = "건너뛰기";
+"button.reveal" = "Finder에 표시";
+"button.details" = "자세히";
+"button.open" = "열기";
+"button.settings" = "설정";
+
+/* The title of the result panel. */
+"result.title" = "변환 완료";
+/* The line that says the file went to the Downloads folder. */
+"result.downloads" = "원본 파일의 폴더에 쓸 수 없어 Downloads 폴더에 저장했습니다.";
+/* The line that says the converted file is not password protected. */
+"result.notProtected" = "변환된 파일에는 암호가 걸려 있지 않습니다.";
+
+/* The prompt for the password. */
+"password.title" = "암호 필요";
+/* The label of the secure text field. */
+"password.field" = "암호";
+/* The button that opens the file with the password. */
+"password.open" = "열기";
+/* The message of a wrong password. */
+"password.wrong" = "암호가 맞지 않습니다. 다시 입력해 주십시오.";
+
+/* The notice of the first launch. */
+"notice.title" = "라이선스와 개인정보";
+"notice.accept" = "동의하고 계속";
+"notice.refuse" = "동의하지 않음";
+/* The text of the notice. */
+"notice.body" = "HWP2DOC은 사용자의 Mac에서 한글 문서를 변환합니다. 변환은 사용자의 Mac에서 이루어집니다. 앱은 문서를 전송하지 않으며, 자동 업데이트 확인의 요청 외에는 개발자에게 아무것도 보내지 않습니다. 이 요청에도 식별자나 문서는 포함되지 않습니다. 앱은 PolyForm Strict License 1.0.0과 추가 조건에 따라 배포됩니다. 전체 고지 문서는 소스의 LICENSE.md 파일과 웹 사이트에 있습니다.";
+/* The compliance panel of the first launch. The text of the body is the
+   short text of item 2 of section 12 of the handoff, in Korean. */
+"compliance.title" = "라이선스와 개인정보 고지";
+"compliance.body" = "이 소프트웨어는 개인이 개인적으로 사용하는 경우와 라이선스가 허용하는 비영리 조직에서 사용하는 경우에 무료입니다. 회사나 교육기관에서 사용하거나 그를 위해 사용하려면 별도의 라이선스가 필요합니다. 앱은 라이선스 준수를 확인하기 위해 설치된 버전마다 한 번, 아래에 적힌 설치 정보를 전송합니다. 서버는 요청이 도착한 IP 주소를 기록합니다. 앱은 문서, 파일 이름, 사용자 이름, 일련번호를 결코 전송하지 않습니다.";
+"compliance.showPayload" = "전송될 내용을 정확히 보기";
+"compliance.ipNote" = "서버는 요청의 IP 주소도 기록합니다.";
+"compliance.choiceLabel" = "HWP2DOC을 어떻게 사용하시겠습니까?";
+"compliance.usePersonal" = "개인 사용";
+"compliance.useOrganization" = "자선단체, 공공기관 또는 라이선스가 허용하는 그 밖의 비영리 조직에서의 사용";
+"compliance.useLicense" = "회사 또는 교육기관에서의 사용";
+"compliance.licenseNote" = "라이선스를 요청하려면 app@academetry.ai로 보내 주십시오. 앱은 30일의 평가 기간 동안 계속 동작합니다. 기간이 끝나면 앱은 실행할 때마다 알림을 보여 주며 계속 동작합니다. 앱이 잠기는 일은 없습니다.";
+"compliance.agree" = "동의하고 계속";
+"compliance.decline" = "거절";
+"compliance.required" = "이 고지에 대한 동의가 필요하므로 앱을 종료합니다.";
+
+/* The font setup of the first launch. */
+"fontSetup.title" = "글꼴 설정";
+/* The checkbox of the font setup. */
+"fontSetup.install" = "동봉된 글꼴을 사용자 글꼴 폴더에 설치하기";
+
+/* The panel of a failure. */
+"failure.title" = "변환에 실패했습니다";
+
+/* The settings window. */
+"settings.title" = "설정";
+"settings.choice" = "기억된 출력 형식";
+"settings.noChoice" = "기억된 선택이 없습니다";
+"settings.clearChoice" = "선택 지우기";
+"settings.makeDefault" = "HWPX 파일의 기본 앱으로 지정";
+"settings.makeDefaultNote" = "HWPX 파일을 두 번 누르면 HWP2DOC으로 열립니다. macOS가 변경을 확인하도록 묻습니다.";
+"settings.makeDefaultFailed" = "macOS가 이 앱을 기본 앱으로 지정하지 않았습니다.";
+"settings.memos" = "PDF의 메모";
+"settings.fontSetup" = "글꼴 설정 다시 실행";
+"settings.updateCheck" = "새 버전을 자동으로 확인";
+"settings.privacy" = "개인정보";
+"settings.showNotice" = "고지문 다시 보기";
+"settings.showPayload" = "마지막으로 전송한 내용 보기";
+"settings.installID" = "설치 식별자";
+"settings.copy" = "복사";
+"settings.privacyDocument" = "개인정보 문서 열기";
+/* The payload of the update check, the only thing the app sends. */
+"settings.payload" = "GET https://academetry.ai/hwp2doc/latest.json\n\n헤더 없음, 식별자 없음, 문서 없음. 이 요청은 업데이트 확인이 켜져 있을 때, 하루에 한 번, 첫 실행의 고지문에 동의한 뒤에만 전송됩니다.";
+
+/* The memo handling. */
+"memos.omit" = "메모를 넣지 않기";
+"memos.appendix" = "메모를 맨 뒤에 넣기";
+
+/* The notice of a newer version. */
+"update.title" = "새 버전이 있습니다";
+"update.message" = "HWP2DOC %1$@을 사용할 수 있습니다. 지금은 %2$@입니다.";
+"update.openPage" = "다운로드 페이지 열기";
+"update.later" = "나중에";
+
+/* The menu of the app. */
+"menu.file" = "파일";
+"menu.open" = "열기…";
+"menu.close" = "닫기";
+"menu.edit" = "편집";
+"menu.cut" = "오려두기";
+"menu.copy" = "복사하기";
+"menu.paste" = "붙여넣기";
+"menu.selectAll" = "전부 선택";
+"menu.hide" = "%@ 가리기";
+"menu.quit" = "%@ 종료";
+
+/* The failure that has no known cause. */
+"failure.unknown" = "파일을 변환하지 못했습니다.";

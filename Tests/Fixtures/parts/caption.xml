@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:tbl>
+        <hp:caption side="TOP">
+          <hp:subList>
+            <hp:p paraPrIDRef="1" styleIDRef="1"><hp:run charPrIDRef="0"><hp:t>그림 1. 위쪽 캡션</hp:t></hp:run></hp:p>
+          </hp:subList>
+        </hp:caption>
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>본문</hp:t></hp:run></hp:p>
+        </hp:subList>
+        <hp:cellSz width="30000" height="1000"/>
+        <hp:tr>
+          <hp:tc>
+            <hp:cellAddr col="0" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="30000" height="1000"/>
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>본문</hp:t></hp:run></hp:p>
+            </hp:subList>
+          </hp:tc>
+        </hp:tr>
+        <hp:caption side="BOTTOM">
+          <hp:subList>
+            <hp:p paraPrIDRef="1" styleIDRef="1"><hp:run charPrIDRef="0"><hp:t>표 1. 아래쪽 캡션</hp:t></hp:run></hp:p>
+          </hp:subList>
+        </hp:caption>
+      </hp:tbl>
+    </hp:run>
+  </hp:p>
+</hs:sec>

@@ -1,0 +1,122 @@
+/* The English strings of HWP2DOC. Section 11 of the handoff asks for the
+   strings of the app in Korean and in English, in string catalogs. */
+
+/* The name of the app. */
+"app.name" = "HWP2DOC";
+
+/* The name of a file, with the name as the only argument. */
+"file.name" = "%@";
+
+/* The title of the choice window. */
+"choice.title" = "Convert to";
+/* The button that writes a Word document. */
+"choice.docx" = "Word document (DOCX)";
+/* The button that writes a PDF. */
+"choice.pdf" = "PDF";
+/* The checkbox that remembers the choice. */
+"choice.remember" = "Remember my choice";
+/* The line that recommends the PDF when no application can open the Word
+   document. */
+"choice.pdfRecommended" = "No application on this Mac can open Word documents. PDF is recommended.";
+
+/* The title of the progress window. */
+"progress.title" = "Converting";
+
+/* The buttons of the app. */
+"button.cancel" = "Cancel";
+"button.ok" = "OK";
+"button.skip" = "Skip";
+"button.reveal" = "Reveal in Finder";
+"button.details" = "Details";
+"button.open" = "Open";
+"button.settings" = "Settings";
+
+/* The title of the result panel. */
+"result.title" = "Converted";
+/* The line that says the file went to the Downloads folder. */
+"result.downloads" = "The folder of the source file cannot be written to, so the file was saved in the Downloads folder.";
+/* The line that says the converted file is not password protected. */
+"result.notProtected" = "The converted file is not password protected.";
+
+/* The prompt for the password. */
+"password.title" = "Password needed";
+/* The label of the secure text field. */
+"password.field" = "Password";
+/* The button that opens the file with the password. */
+"password.open" = "Open";
+/* The message of a wrong password. */
+"password.wrong" = "The password did not open the file. Try again.";
+
+/* The notice of the first launch. */
+"notice.title" = "License and privacy";
+"notice.accept" = "Accept and continue";
+"notice.refuse" = "Do not accept";
+/* The text of the notice. */
+"notice.body" = "HWP2DOC converts Hancom documents on your Mac. The conversion runs on your Mac. The app does not upload your documents, and it sends nothing to the developer except the request of the automatic update check, which carries no identifier and no document. The app is distributed under the PolyForm Strict License 1.0.0 with an additional restriction. The full notice is in the LICENSE.md file of the source and on the web site.";
+/* The compliance panel of the first launch. The text of the body is the
+   short text of item 2 of section 12 of the handoff, as written. */
+"compliance.title" = "License and privacy notice";
+"compliance.body" = "The software is free for personal use by individuals and for the noncommercial organizations the license permits. Use by or for a company or an educational institution needs a separate license. The app sends the listed installation details once per installed version to verify license compliance. The server records the IP address the report arrives from. The app never sends documents, file names, user names, or serial numbers.";
+"compliance.showPayload" = "Show exactly what will be sent";
+"compliance.ipNote" = "The server also records the IP address of the request.";
+"compliance.choiceLabel" = "How will you use HWP2DOC?";
+"compliance.usePersonal" = "Personal use";
+"compliance.useOrganization" = "Use for a charity, government body, or other noncommercial organization that the license permits";
+"compliance.useLicense" = "Use for a company or an educational institution";
+"compliance.licenseNote" = "To request a license, write to app@academetry.ai. The app keeps working during a 30 day evaluation period. When the period ends, the app shows a reminder at each launch and keeps working. It never locks.";
+"compliance.agree" = "Agree and Continue";
+"compliance.decline" = "Decline";
+"compliance.required" = "The agreement to this notice is required, so the app closes.";
+
+/* The font setup of the first launch. */
+"fontSetup.title" = "Set up the fonts";
+/* The checkbox of the font setup. */
+"fontSetup.install" = "Install the bundled fonts into your font folder";
+
+/* The panel of a failure. */
+"failure.title" = "The conversion failed";
+
+/* The settings window. */
+"settings.title" = "Settings";
+"settings.choice" = "Remembered output";
+"settings.noChoice" = "No choice is remembered";
+"settings.clearChoice" = "Forget the choice";
+"settings.makeDefault" = "Make default for HWPX files";
+"settings.makeDefaultNote" = "HWP2DOC will open HWPX files when you double click them. macOS will ask you to confirm the change.";
+"settings.makeDefaultFailed" = "macOS did not let the app become the default application.";
+"settings.memos" = "Memos in the PDF";
+"settings.fontSetup" = "Set up the fonts again";
+"settings.updateCheck" = "Check for a newer version automatically";
+"settings.privacy" = "Privacy";
+"settings.showNotice" = "Show the notice again";
+"settings.showPayload" = "Show the last payload that was sent";
+"settings.installID" = "Install id";
+"settings.copy" = "Copy";
+"settings.privacyDocument" = "Open the privacy document";
+/* The payload of the update check, the only thing the app sends. */
+"settings.payload" = "GET https://academetry.ai/hwp2doc/latest.json\n\nNo headers, no identifier, no document. The request is sent only when the update check is on, only once a day, and only after the notice of the first launch has been answered.";
+
+/* The memo handling. */
+"memos.omit" = "Leave the memos out";
+"memos.appendix" = "Put the memos at the end";
+
+/* The notice of a newer version. */
+"update.title" = "A newer version is available";
+"update.message" = "HWP2DOC %1$@ is available. You are running %2$@.";
+"update.openPage" = "Open the download page";
+"update.later" = "Not now";
+
+/* The menu of the app. */
+"menu.file" = "File";
+"menu.open" = "Open…";
+"menu.close" = "Close";
+"menu.edit" = "Edit";
+"menu.cut" = "Cut";
+"menu.copy" = "Copy";
+"menu.paste" = "Paste";
+"menu.selectAll" = "Select All";
+"menu.hide" = "Hide %@";
+"menu.quit" = "Quit %@";
+
+/* The failure that has no known cause. */
+"failure.unknown" = "The file could not be converted.";

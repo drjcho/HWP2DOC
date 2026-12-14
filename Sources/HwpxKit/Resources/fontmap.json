@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "comment": "Font substitution map. Section 10 of docs/HWP2DOC_Development_Handoff.md. The 22 names are the fonts of the reference sample; the list grows from other files as they arrive. A family lists the names Core Text reports for it: a Mac with the Nanum fonts of the system has 'Nanum Gothic', and the bundled files call themselves 'NanumGothic'.",
+  "families": {
+    "serif": ["함초롬바탕", "Noto Serif KR", "Nanum Myeongjo", "NanumMyeongjo", "AppleMyungjo"],
+    "sans": ["함초롬돋움", "Noto Sans KR", "Nanum Gothic", "NanumGothic", "Apple SD Gothic Neo"],
+    "latin": ["Times New Roman"]
+  },
+  "map": [
+    {
+      "match": ["함초롬바탕", "한컴바탕", "바탕", "바탕체", "명조", "한양신명조", "신명 신명조", "신명 신문명조", "휴먼명조", "-윤명조150"],
+      "family": "serif",
+      "weight": "regular"
+    },
+    {
+      "match": ["한양견명조"],
+      "family": "serif",
+      "weight": "bold"
+    },
+    {
+      "match": ["함초롬돋움", "한컴 고딕", "굴림", "돋움", "돋움체", "맑은 고딕", "한양중고딕", "-윤고딕120", "-윤고딕120-90%"],
+      "family": "sans",
+      "weight": "regular"
+    },
+    {
+      "match": ["한양견고딕"],
+      "family": "sans",
+      "weight": "bold"
+    },
+    {
+      "match": ["HCI Poppy"],
+      "family": "latin",
+      "weight": "regular"
+    }
+  ],
+  "fallback": {
+    "FCAT_MYUNGJO": "serif",
+    "FCAT_GOTHIC": "sans",
+    "default": "serif"
+  }
+}

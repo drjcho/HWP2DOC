@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:secPr>
+    <hp:pagePr width="59528" height="84188" left="8504" right="8504" top="5669" bottom="4252" header="4252" footer="4252" gutter="0" landscape="NARROWLY" borderFillIDRef="1" break="PAGE">
+      <hp:switch>
+        <hp:case namespace="http://www.hancom.co.kr/schema/paragraph/HwpUnitChar">
+          <hp:margin left="8504" right="8504" top="5669" bottom="4252"/>
+        </hp:case>
+        <hp:default>
+          <hp:margin left="17008" right="17008" top="11338" bottom="8504"/>
+        </hp:default>
+      </hp:switch>
+    </hp:pagePr>
+  </hp:secPr>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>가로 방향 페이지의 문단입니다.</hp:t></hp:run>
+  </hp:p>
+</hs:sec>

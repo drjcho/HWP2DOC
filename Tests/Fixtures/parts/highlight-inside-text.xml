@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:t>강조<hp:markpenBegin color="#FFFF00"/>가운데<hp:markpenEnd/>바깥</hp:t>
+    </hp:run>
+  </hp:p>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:t>앞<hp:markpenBegin color="#00FF00"/>한<hp:markpenEnd/>뒤</hp:t>
+    </hp:run>
+  </hp:p>
+</hs:sec>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hh:head xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph">
+  <hh:beginNum page="1" footnote="1" endnote="1" pic="1" tbl="1" shape="1" sec="1"/>
+  <hh:refList>
+    <hh:fontfaces>
+      <hh:fontface lang="HANGUL" font="함초롬" id="1" type="TTF" isEmbedded="0">
+        <hh:fontname>함초롬</hh:fontname>
+      </hh:fontface>
+      <hh:fontface lang="LATIN" font="Arial" id="2" type="TTF" isEmbedded="0">
+        <hh:fontname>Arial</hh:fontname>
+      </hh:fontface>
+      <hh:fontface lang="OTHER" font="Times New Roman" id="3" type="TTF" isEmbedded="0">
+        <hh:fontname>Times New Roman</hh:fontname>
+      </hh:fontface>
+    </hh:fontfaces>
+    <hh:borderfills>
+      <hh:borderFill id="1" borderFill="1" fill="NONE">
+        <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+        <hh:left borderType="SOLID" width="0.12 mm" color="#000000"/>
+        <hh:right borderType="DOTTED" width="0.12 mm" color="#000000"/>
+        <hh:top borderType="DASHED" width="0.12 mm" color="#000000"/>
+        <hh:bottom borderType="DOUBLE" width="0.12 mm" color="#000000"/>
+        <hh:horizontal borderType="WAVE" width="0.12 mm" color="#000000"/>
+        <hh:vertical borderType="DOUBLE_WAVE" width="0.12 mm" color="#000000"/>
+      </hh:borderFill>
+      <hh:borderFill id="2" borderFill="1" fill="NONE">
+        <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+        <hh:left borderType="SOLID" width="0.12 mm" color="#000000"/>
+        <hh:right borderType="NONE" width="0.12 mm" color="#000000"/>
+        <hh:top borderType="NONE" width="0.12 mm" color="#000000"/>
+        <hh:bottom borderType="NONE" width="0.12 mm" color="#000000"/>
+        <hh:horizontal borderType="NONE" width="0.12 mm" color="#000000"/>
+        <hh:vertical borderType="NONE" width="0.12 mm" color="#000000"/>
+      </hh:borderFill>
+    </hh:borderfills>
+    <hh:charProperties>
+      <hh:charPr id="0" height="1000" color="#000000" shadeColor="NONE" ratio="100" spacing="0" relSz="100" offset="0" bold="0" italic="0" underline="NONE" strikeout="0" outline="0" shadow="0" vertAlign="BASELINE" hangulfontRef="1" latinfontRef="2" hanjafontRef="1" japanesefontRef="1" otherfontRef="3" symbolfontRef="3" userfontRef="1"/>
+      <hh:charPr id="1" height="1200" color="#FF0000" shadeColor="#FFFF00" ratio="110" spacing="5" relSz="100" offset="0" bold="1" italic="0" underline="BOTTOM" strikeout="0" outline="0" shadow="0" vertAlign="BASELINE" hangulfontRef="1" latinfontRef="2" hanjafontRef="1" japanesefontRef="1" otherfontRef="3" symbolfontRef="3" userfontRef="1" hangulratio="110" latinratio="105" hanjaratio="108" japaneseratio="106" otherratio="103" symbolratio="102" userratio="101" hangulspacing="5" latinspacing="4" hanjaspacing="3" japanesespacing="2" otherspacing="1" symbolspacing="0" userspacing="6" hangulrelSz="100" latinrelSz="95" hanjarelSz="98" japaneseRelSz="99" otherrelSz="97" symbolrelSz="96" userrelSz="94" hanguloffset="10" latinoffset="20" hanjaoffset="30" japaneseoffset="40" otheroffset="50" symboloffset="60" useroffset="70"/>
+      <hh:charPr id="2" height="1000" color="#000000" shadeColor="NONE" ratio="100" spacing="0" relSz="100" offset="0" bold="0" italic="0" underline="NONE" strikeout="0" outline="0" shadow="0" vertAlign="SUPERSCRIPT" hangulfontRef="1" latinfontRef="2" hanjafontRef="1" japanesefontRef="1" otherfontRef="3" symbolfontRef="3" userfontRef="1"/>
+    </hh:charProperties>
+    <hh:tabProperties>
+      <hh:tabDef id="0" tab="8504,17008,25512"/>
+    </hh:tabProperties>
+    <hh:numberings>
+      <hh:numbering id="1" start="1">
+        <hh:level text="%1." indent="0" margin="0"/>
+      </hh:numbering>
+    </hh:numberings>
+    <hh:paraProperties>
+      <hh:paraPr id="0" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="1" align="CENTER" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="160" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="2" align="LEFT" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="FIXED" lineSpacing="1000" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="3" align="RIGHT" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="BETWEEN_FONT_LINES" lineSpacing="0" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="4" align="DISTRIBUTE" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="BETWEEN_FONT_LINES_AT_LEAST" lineSpacing="0" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="5" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="BETWEEN_FONT_LINES_WITH_EXTRA" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="6" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="INHERIT_FROM_LINKED_STYLE" lineSpacing="0" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="7" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="ONLY_IN_FIXED" lineSpacing="0" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="8" align="JUSTIFY" heading="BULLET" bulletIDRef="1" bulletLevel="0" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+      <hh:paraPr id="9" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1">
+        <hp:switch>
+          <hp:case namespace="http://www.hancom.co.kr/schema/paragraph/HwpUnitChar">
+            <hp:margin indentFirstLine="1310" indentLeft="2620" indentRight="5240" spaceBefore="720" spaceAfter="360"/>
+            <hp:lineSpacing type="PERCENT" value="160"/>
+          </hp:case>
+          <hp:default>
+            <hp:margin indentFirstLine="2620" indentLeft="5240" indentRight="10480" spaceBefore="1440" spaceAfter="720"/>
+            <hp:lineSpacing type="PERCENT" value="160"/>
+          </hp:default>
+        </hp:switch>
+      </hh:paraPr>
+      <hh:paraPr id="10" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1">
+        <hp:switch>
+          <hp:default>
+            <hp:margin indentFirstLine="2620" indentLeft="5240" indentRight="10480" spaceBefore="1440" spaceAfter="720"/>
+            <hp:lineSpacing type="PERCENT" value="160"/>
+          </hp:default>
+        </hp:switch>
+      </hh:paraPr>
+      <hh:paraPr id="11" align="JUSTIFY" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1">
+        <hp:switch>
+          <hp:case namespace="http://www.hancom.co.kr/schema/paragraph/HwpUnitChar">
+            <hp:margin indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="100" spaceAfter="200"/>
+          </hp:case>
+        </hp:switch>
+      </hh:paraPr>
+    </hh:paraProperties>
+    <hh:styles>
+      <hh:style id="0" name="본문" type="PARAGRAPH" charPrIDRef="0" paraPrIDRef="0" basedOn="0" nextStyleIDRef="0" linkStyleIDRef="0"/>
+      <hh:style id="1" name="제목" type="PARAGRAPH" charPrIDRef="1" paraPrIDRef="1" basedOn="0" nextStyleIDRef="0" linkStyleIDRef="0"/>
+    </hh:styles>
+    <hh:bullets>
+      <hh:bullet id="1" text="●" fontRef="1"/>
+      <hh:bullet id="2" text="&#xF0A7;" fontRef="1"/>
+    </hh:bullets>
+  </hh:refList>
+</hh:head>

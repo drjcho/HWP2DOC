@@ -1,0 +1,134 @@
+{
+  "default-configuration": "Release",
+  "configurations": [
+    "Debug",
+    "Release",
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base",
+    ],
+  },
+  "packages": [
+    {
+      "kind": "local",
+      "path": "..",
+    },
+  ],
+  "files": [
+    {
+      "kind": "group",
+      "path": "HWP2DOC",
+      "children": [
+        {
+          "kind": "group",
+          "path": "Resources",
+          "children": [
+            { "kind": "group", "path": "en.lproj" },
+            { "kind": "group", "path": "ko.lproj" },
+            { "path": "en.lproj/Localizable.strings", "target-membership": [ "HWP2DOC/resources" ] },
+            { "path": "ko.lproj/Localizable.strings", "target-membership": [ "HWP2DOC/resources" ] },
+            { "path": "Info.plist" },
+            { "path": "PRIVACY.md", "target-membership": [ "HWP2DOC/resources" ] },
+            { "path": "AppIcon.icns", "target-membership": [ "HWP2DOC/resources" ] },
+          ],
+        },
+        { "path": "HWP2DOCMain.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "AppDelegate.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "AppController.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "ChoicePanel.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "Panels.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "FirstLaunchPanels.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "SettingsWindow.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "MainMenu.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "Text.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "PDFSupport.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "WindowRegistry.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "UpdatePanel.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "ComplianceNoticePanel.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+        { "path": "ComplianceSupport.swift", "target-membership": [ "HWP2DOC/compile-sources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "path": "../Fonts",
+      "children": [
+        { "path": "NanumGothic.ttf", "target-membership": [ "HWP2DOC/resources" ] },
+        { "path": "NanumGothicBold.ttf", "target-membership": [ "HWP2DOC/resources" ] },
+        { "path": "NanumMyeongjo.ttf", "target-membership": [ "HWP2DOC/resources" ] },
+        { "path": "NanumMyeongjoBold.ttf", "target-membership": [ "HWP2DOC/resources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        { "path": "<PRODUCTS>/HWP2DOC.app", "id": "2361235430C91DF600ECD78D", "type": "wrapper.application", "index": false },
+      ],
+    },
+  ],
+  "targets": [
+    {
+      "name": "HWP2DOC",
+      "id": "2361235330C91DF600ECD78D",
+      "product": "Products/HWP2DOC.app",
+      "product-type": "application",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        "resources",
+      ],
+      "package-product-members": [
+        {
+          "package": "..",
+          "product-name": "Hwp2docApp",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "..",
+          "product-name": "HwpxKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "..",
+          "product-name": "HwpxLayout",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "ARCHS": [
+          "arm64",
+          "x86_64",
+        ],
+        "CODE_SIGN_IDENTITY": "-",
+        "CODE_SIGN_STYLE": "Manual",
+        "COMBINE_HIDPI_IMAGES": "YES",
+        "COMPLIANCE_CONDITION": "",
+        "COMPLIANCE_ENABLED": "NO",
+        "CURRENT_PROJECT_VERSION": "1",
+        "ENABLE_APP_SANDBOX": "NO",
+        "ENABLE_HARDENED_RUNTIME": "YES",
+        "GENERATE_INFOPLIST_FILE": "NO",
+        "INFOPLIST_FILE": "HWP2DOC/Resources/Info.plist",
+        "MACOSX_DEPLOYMENT_TARGET": "13.0",
+        "MARKETING_VERSION": "1.0.0",
+        "ONLY_ACTIVE_ARCH": "NO",
+        "PDF_CONDITION": "PDF_ENABLED",
+        "PDF_ENABLED": "YES",
+        "PRODUCT_BUNDLE_IDENTIFIER": "ai.academetry.hwp2doc",
+        "PRODUCT_NAME": "HWP2DOC",
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS": "$(PDF_CONDITION) $(UPDATE_CHECK_CONDITION) $(COMPLIANCE_CONDITION)",
+        "SWIFT_EMIT_LOC_STRINGS": "YES",
+        "SWIFT_VERSION": "5.0",
+        "UPDATE_CHECK_CONDITION": "",
+        "UPDATE_CHECK_ENABLED": "NO",
+      },
+    },
+  ],
+  "build-settings": {
+    "ALWAYS_SEARCH_USER_PATHS": "NO",
+    "CLANG_ENABLE_OBJC_ARC": "YES",
+    "CODE_SIGN_IDENTITY": "-",
+    "CODE_SIGN_STYLE": "Manual",
+    "ENABLE_HARDENED_RUNTIME": "YES",
+    "GCC_NO_COMMON_BLOCKS": "YES",
+    "MACOSX_DEPLOYMENT_TARGET": "13.0",
+  },
+}

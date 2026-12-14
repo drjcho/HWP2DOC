@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>메모가 있는 문단</hp:t></hp:run>
+    <hp:run charPrIDRef="0">
+      <hp:ctrl type="FIELD_BEGIN"/>
+      <hp:ctrl type="MEMO" name="author" value="작성자"/>
+      <hp:ctrl type="MEMO" name="date" value="2026-01-01"/>
+      <hp:ctrl type="MEMO" name="time" value="09:00"/>
+      <hp:subList>
+        <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>메모 내용입니다.</hp:t></hp:run></hp:p>
+      </hp:subList>
+    </hp:run>
+    <hp:run charPrIDRef="0"><hp:ctrl type="FIELD_END"/></hp:run>
+  </hp:p>
+</hs:sec>

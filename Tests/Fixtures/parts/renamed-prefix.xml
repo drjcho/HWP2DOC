@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:zz="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <zz:p paraPrIDRef="0" styleIDRef="0">
+    <zz:run charPrIDRef="0"><zz:t>첫 번째 문단입니다.</zz:t></zz:run>
+    <zz:linesegarray>
+      <zz:lineseg textPos="0" vertPos="0" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </zz:linesegarray>
+  </zz:p>
+  <zz:p paraPrIDRef="0" styleIDRef="0">
+    <zz:run charPrIDRef="0"><zz:t>둘째 문단에 </zz:t><zz:tab/><zz:t>탭이 있습니다.</zz:t></zz:run>
+    <zz:linesegarray>
+      <zz:lineseg textPos="0" vertPos="1000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+      <zz:lineseg textPos="9" vertPos="2000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </zz:linesegarray>
+  </zz:p>
+  <zz:p paraPrIDRef="0" styleIDRef="0">
+    <zz:run charPrIDRef="0"><zz:t>줄바꿈</zz:t><zz:lineBreak/><zz:t>이 있는 문단.</zz:t></zz:run>
+    <zz:linesegarray>
+      <zz:lineseg textPos="0" vertPos="3000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+      <zz:lineseg textPos="4" vertPos="4000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </zz:linesegarray>
+  </zz:p>
+  <zz:p paraPrIDRef="0" styleIDRef="0">
+    <zz:run charPrIDRef="0"><zz:t> </zz:t></zz:run>
+  </zz:p>
+</hs:sec>

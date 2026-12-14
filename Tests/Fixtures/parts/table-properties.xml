@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- The four table properties of section 7 on one table: the header of the
+     table, the break mode of the table, the margin of the table and of a
+     cell, and the vertical alignment of a cell. -->
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:tbl repeatHeader="1" pageBreak="CELL" rowCnt="2" colCnt="2">
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>제목</hp:t></hp:run></hp:p>
+        </hp:subList>
+        <hp:sz width="34020" height="4000"/>
+        <hp:inMargin left="1417" right="1417" top="567" bottom="567"/>
+        <hp:outMargin left="850" right="850" top="567" bottom="567"/>
+        <hp:tr>
+          <hp:tc header="1">
+            <hp:subList vertAlign="CENTER">
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>머리</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="17010" height="2000"/>
+            <hp:cellMargin left="850" right="850" top="283" bottom="283"/>
+          </hp:tc>
+          <hp:tc header="1">
+            <hp:subList vertAlign="BOTTOM">
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>값</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="1" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="17010" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+        <hp:tr>
+          <hp:tc header="0">
+            <hp:subList vertAlign="TOP">
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>본문</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="1"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="34020" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+      </hp:tbl>
+    </hp:run>
+  </hp:p>
+</hs:sec>

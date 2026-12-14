@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>첫 번째 문단입니다.</hp:t></hp:run>
+    <hp:linesegarray>
+      <hp:lineseg textPos="0" vertPos="0" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </hp:linesegarray>
+  </hp:p>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>둘째 문단에 </hp:t><hp:tab/><hp:t>탭이 있습니다.</hp:t></hp:run>
+    <hp:linesegarray>
+      <hp:lineseg textPos="0" vertPos="1000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+      <hp:lineseg textPos="9" vertPos="2000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </hp:linesegarray>
+  </hp:p>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>줄바꿈</hp:t><hp:lineBreak/><hp:t>이 있는 문단.</hp:t></hp:run>
+    <hp:linesegarray>
+      <hp:lineseg textPos="0" vertPos="3000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+      <hp:lineseg textPos="4" vertPos="4000" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </hp:linesegarray>
+  </hp:p>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t> </hp:t></hp:run>
+  </hp:p>
+</hs:sec>

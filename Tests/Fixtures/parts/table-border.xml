@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- A table whose border fill has one side with a line and three sides
+     without one. The writer writes a side without a line as w:val="nil". -->
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:tbl borderFillIDRef="2" pageBreak="TABLE" rowCnt="1" colCnt="1">
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>테두리</hp:t></hp:run></hp:p>
+        </hp:subList>
+        <hp:sz width="30000" height="2000"/>
+        <hp:tr>
+          <hp:tc borderFillIDRef="2">
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>칸</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="30000" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+      </hp:tbl>
+    </hp:run>
+  </hp:p>
+</hs:sec>

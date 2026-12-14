@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:secPr>
+    <hp:headerReference type="DEFAULT" id="1" partName="Contents/header0.xml"/>
+    <hp:footerReference type="DEFAULT" id="2" partName="Contents/footer0.xml"/>
+    <hp:pagePr width="59528" height="84188" left="8504" right="8504" top="5669" bottom="4252" header="4252" footer="4252" gutter="0" landscape="PORTRAIT" borderFillIDRef="1" break="PAGE"/>
+    <hp:footNotePr>
+      <hp:numbering type="PAGE" newNum="1" prefixChar="" suffixChar=""/>
+    </hp:footNotePr>
+    <hp:endNotePr>
+      <hp:numbering type="PAGE" newNum="1" prefixChar="" suffixChar=""/>
+    </hp:endNotePr>
+  </hp:secPr>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>각주와 미주가 있는 문단입니다.</hp:t></hp:run>
+    <hp:run charPrIDRef="0">
+      <hp:footNote number="1">
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>각주 내용입니다.</hp:t></hp:run></hp:p>
+        </hp:subList>
+      </hp:footNote>
+    </hp:run>
+    <hp:run charPrIDRef="0">
+      <hp:endNote number="1">
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>미주 내용입니다.</hp:t></hp:run></hp:p>
+        </hp:subList>
+      </hp:endNote>
+    </hp:run>
+  </hp:p>
+</hs:sec>

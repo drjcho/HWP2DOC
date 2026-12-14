@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hp:head xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hh:refList>
+    <hh:fontfaces>
+      <hh:fontface lang="HANGUL" font="함초롬" id="1" type="TTF" isEmbedded="0">
+        <hh:fontname>함초롬</hh:fontname>
+      </hh:fontface>
+      <hh:fontface lang="LATIN" font="Arial" id="2" type="TTF" isEmbedded="0">
+        <hh:fontname>Arial</hh:fontname>
+      </hh:fontface>
+    </hh:fontfaces>
+    <hh:charProperties>
+      <hh:charPr id="0" height="1000" color="#000000" shadeColor="NONE" ratio="100" spacing="0" relSz="100" offset="0" bold="0" italic="0" underline="NONE" strikeout="0" outline="0" shadow="0" vertAlign="BASELINE" hangulfontRef="1" latinfontRef="2" hanjafontRef="1" japanesefontRef="1" otherfontRef="2" symbolfontRef="2" userfontRef="1"/>
+    </hh:charProperties>
+    <hh:paraProperties>
+      <hh:paraPr id="0" align="CENTER" heading="NONE" breakSetting="" pageBreak="0" columnBreak="0" indentFirstLine="0" indentLeft="0" indentRight="0" spaceBefore="0" spaceAfter="0" lineSpacingType="PERCENT" lineSpacing="100" tabDefIDRef="0" borderFillIDRef="0" condense="0" snapToGrid="1"/>
+    </hh:paraProperties>
+    <hh:styles>
+      <hh:style id="0" name="머리말" type="PARAGRAPH" charPrIDRef="0" paraPrIDRef="0" basedOn="0" nextStyleIDRef="0" linkStyleIDRef="0"/>
+    </hh:styles>
+  </hh:refList>
+</hp:head>

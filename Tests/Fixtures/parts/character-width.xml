@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="1"><hp:t>넓은 글자</hp:t></hp:run>
+    <hp:linesegarray>
+      <hp:lineseg textPos="0" vertPos="0" vertSize="1200" textHeight="1200" baseline="1020" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </hp:linesegarray>
+  </hp:p>
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0"><hp:t>보통 글자</hp:t></hp:run>
+    <hp:linesegarray>
+      <hp:lineseg textPos="0" vertPos="1200" vertSize="1000" textHeight="1000" baseline="850" spacing="0" horzPos="0" horzSize="0" flags="0"/>
+    </hp:linesegarray>
+  </hp:p>
+</hs:sec>

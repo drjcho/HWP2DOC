@@ -1,0 +1,10 @@
+{
+  "comment": "The applications that can open a DOCX file. Section 11 of the handoff names Microsoft Word, Apple Pages, LibreOffice, Hancom Office and ONLYOFFICE. The bundle identifiers of the applications that are installed on a Mac may differ from these names, so the identifiers are kept as data and the file is read at run time.",
+  "bundleIdentifiers": [
+    "com.microsoft.Word",
+    "com.apple.iWork.Pages",
+    "org.libreoffice.script",
+    "com.hancom.office.hwp",
+    "com.onlyoffice.desktopeditors"
+  ]
+}

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:tbl>
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>가로 병합</hp:t></hp:run></hp:p>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>병합된 셀</hp:t></hp:run></hp:p>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>오른쪽</hp:t></hp:run></hp:p>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>세로 병합</hp:t></hp:run></hp:p>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>아래</hp:t></hp:run></hp:p>
+        </hp:subList>
+        <hp:cellSz width="34020" height="2000"/>
+        <hp:cellMargin>
+          <hp:lef margin="1417"/><hp:right margin="1417"/><hp:top margin="567"/><hp:bottom margin="567"/>
+        </hp:cellMargin>
+        <hp:tr>
+          <hp:tc>
+            <hp:cellAddr col="0" row="0"/>
+            <hp:cellSpan col="2" row="1"/>
+            <hp:cellSz width="34020" height="2000"/>
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>가로 병합</hp:t></hp:run></hp:p>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>병합된 셀</hp:t></hp:run></hp:p>
+            </hp:subList>
+          </hp:tc>
+          <hp:tc>
+            <hp:cellAddr col="2" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="17010" height="2000"/>
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>오른쪽</hp:t></hp:run></hp:p>
+            </hp:subList>
+          </hp:tc>
+        </hp:tr>
+        <hp:tr>
+          <hp:tc>
+            <hp:cellAddr col="0" row="1"/>
+            <hp:cellSpan col="1" row="2"/>
+            <hp:cellSz width="17010" height="4000"/>
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>세로 병합</hp:t></hp:run></hp:p>
+            </hp:subList>
+          </hp:tc>
+          <hp:tc>
+            <hp:cellAddr col="1" row="1"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="17010" height="2000"/>
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>아래</hp:t></hp:run></hp:p>
+            </hp:subList>
+          </hp:tc>
+        </hp:tr>
+      </hp:tbl>
+    </hp:run>
+  </hp:p>
+</hs:sec>

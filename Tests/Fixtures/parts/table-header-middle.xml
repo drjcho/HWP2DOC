@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- A table whose third row says it is a header row. Word repeats only
+     the leading rows of a table, so the third row must not carry the
+     header: the second row is not a header row, so the run of leading
+     header rows ends at the first one. -->
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:tbl repeatHeader="1" pageBreak="TABLE" rowCnt="3" colCnt="1">
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>표</hp:t></hp:run></hp:p>
+        </hp:subList>
+        <hp:sz width="30000" height="6000"/>
+        <hp:tr>
+          <hp:tc header="1">
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>첫 줄</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="30000" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+        <hp:tr>
+          <hp:tc header="0">
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>둘째 줄</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="1"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="30000" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+        <hp:tr>
+          <hp:tc header="1">
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>셋째 줄</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="2"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="30000" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+      </hp:tbl>
+    </hp:run>
+  </hp:p>
+</hs:sec>

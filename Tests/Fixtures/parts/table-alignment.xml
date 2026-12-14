@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- A cell whose second sublist names no vertical alignment. The
+     alignment of the cell is the one of its first sublist, and a sublist
+     that names none leaves it as it was. -->
+<hs:sec xmlns:hs="http://www.hancom.co.kr/hwpml/2011/section" xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head">
+  <hp:p paraPrIDRef="0" styleIDRef="0">
+    <hp:run charPrIDRef="0">
+      <hp:tbl pageBreak="TABLE" rowCnt="1" colCnt="1">
+        <hp:subList>
+          <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>표</hp:t></hp:run></hp:p>
+        </hp:subList>
+        <hp:sz width="30000" height="2000"/>
+        <hp:tr>
+          <hp:tc>
+            <hp:subList vertAlign="CENTER">
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>가운데</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:subList>
+              <hp:p paraPrIDRef="0" styleIDRef="0"><hp:run charPrIDRef="0"><hp:t>둘째 목록</hp:t></hp:run></hp:p>
+            </hp:subList>
+            <hp:cellAddr col="0" row="0"/>
+            <hp:cellSpan col="1" row="1"/>
+            <hp:cellSz width="30000" height="2000"/>
+          </hp:tc>
+        </hp:tr>
+      </hp:tbl>
+    </hp:run>
+  </hp:p>
+</hs:sec>
