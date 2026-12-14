@@ -46,9 +46,8 @@ Several files can be dropped at once; they are converted one after another.
 
 ## Converting a Word file to HWPX
 
-* Right click one or more `.docx` files in Finder and choose **Quick
-  Actions → Convert to HWPX**. On some versions of macOS the item is under
-  **Services**.
+* Right click one or more `.docx` files in Finder and choose **Services
+  → Convert to HWPX**.
 * Or drag the `.docx` onto the HWP2DOC icon.
 
 The HWPX file is written next to the Word file. Open it in Hangul, Hancom

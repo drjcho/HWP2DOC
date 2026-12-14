@@ -33,8 +33,7 @@ xattr -dr com.apple.quarantine /Applications/HWP2DOC.app
 
 3. Open **System Settings → Keyboard → Keyboard Shortcuts → Services →
    Files and Folders** and make sure **Convert to HWPX** is ticked.
-4. In Finder, right click a `.docx` file; the item is under **Quick
-   Actions** or **Services**.
+4. In Finder, right click a `.docx` file; the item is under **Services**.
 
 ## Word says the file has unreadable content, or opens it as plain text
 

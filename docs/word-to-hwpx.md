@@ -6,8 +6,8 @@ open.
 
 ## How to use it
 
-* **Finder:** right click one or more `.docx` files, choose **Quick Actions
-  → Convert to HWPX** (or **Services → Convert to HWPX**).
+* **Finder:** right click one or more `.docx` files, choose **Services
+  → Convert to HWPX**.
 * **App icon:** drag `.docx` files onto HWP2DOC.
 * **Command line:**
 

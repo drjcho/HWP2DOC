@@ -39,7 +39,7 @@
 | --- | --- | --- |
 | HWPX (`.hwpx`, Hangul 2014 and later, KS X 6101 / OWPML) | Word (`.docx`) | Open the file with HWP2DOC |
 | HWP 5.0 (`.hwp`, the binary format of Hangul) | Word (`.docx`) | Open the file with HWP2DOC |
-| Word (`.docx`) | HWPX (`.hwpx`) | Right click the file in Finder, then **Quick Actions → Convert to HWPX** |
+| Word (`.docx`) | HWPX (`.hwpx`) | Right click the file in Finder, then **Services → Convert to HWPX** |
 
 The converted file is saved next to the original with the same name and the
 new extension. An existing file is never overwritten: the app writes
@@ -79,7 +79,7 @@ Highlights:
    [releases page](https://github.com/drjcho/HWP2DOC/releases/latest).
 2. Open the disk image and drag **HWP2DOC** onto **Applications**, as the
    window shows.
-3. The app is not notarized by Apple yet, so macOS stops it the first time:
+3. The app is not notarized by Apple yet, so macOS may stop it the first time:
    1. Double click HWP2DOC in Applications. macOS says *"HWP2DOC.app" Not
       Opened*. Click **Done**, not **Move to Trash**.
    2. Open **System Settings → Privacy & Security**, scroll down to
@@ -121,8 +121,7 @@ To make HWP2DOC the app that opens HWPX files on a double click, open the
 app's **Settings** and choose **Make default for HWPX files**.
 
 **Word to Hangul.** Right click one or more `.docx` files in Finder and
-choose **Quick Actions → Convert to HWPX** (on some Macs: **Services →
-Convert to HWPX**). The HWPX file appears next to each Word file. You can also
+choose **Services → Convert to HWPX**. The HWPX file appears next to each Word file. You can also
 drag a `.docx` onto the app icon.
 
 Read the [user guide](docs/user-guide.md) for every window and setting, and

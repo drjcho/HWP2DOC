@@ -57,18 +57,18 @@ HWP2DOC $version
 Install
 1. Drag HWP2DOC onto the Applications folder in this window.
 2. Open Applications and double click HWP2DOC. The app is signed but not
-   notarized by Apple, so macOS stops it the first time:
+   notarized by Apple, so macOS may stop it the first time:
    a. Click Done in the message.
    b. Open System Settings, then Privacy & Security.
    c. Scroll down to Security and click Open Anyway next to
       "HWP2DOC was blocked", then confirm with your password.
-   macOS asks only once. Install Guide.pdf shows every step with pictures.
+   macOS asks only once. Install Guide.pdf shows the steps with pictures.
 
 Use
 * Double click a .hwp or .hwpx file, or drop it on the app, to get a
   Word file next to it.
-* Right click a .docx in Finder and choose Convert to HWPX (under
-  Services or Quick Actions) to get an HWPX file next to it.
+* Right click a .docx in Finder and choose Services > Convert to
+  HWPX to get an HWPX file next to it.
 
 Remove
 Double click "Uninstall HWP2DOC.command".
